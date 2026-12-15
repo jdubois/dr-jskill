@@ -101,7 +101,7 @@ public class TestcontainersConfiguration {
   @Bean
   @ServiceConnection
   public PostgreSQLContainer postgresContainer() {
-    return new PostgreSQLContainer("postgres:18-alpine");
+    return new PostgreSQLContainer("postgres:19-alpine");
   }
 }
 ```
@@ -352,7 +352,7 @@ public class TestcontainersConfiguration {
     @Bean
     @ServiceConnection
     public PostgreSQLContainer postgresContainer() {
-        return new PostgreSQLContainer("postgres:18-alpine");
+        return new PostgreSQLContainer("postgres:19-alpine");
     }
 }
 ```
@@ -681,7 +681,7 @@ This naming convention allows:
 - Test complete user flows and edge cases
 
 ### 4. TestContainers Configuration
-- Use lightweight PostgreSQL Alpine image (`postgres:18-alpine`)
+- Use lightweight PostgreSQL Alpine image (`postgres:19-alpine`)
 - Share container across tests with `@Container static` field
 - Use `@ServiceConnection` for automatic Spring Boot configuration
 - Container starts once per test class, improving performance
@@ -778,7 +778,7 @@ Add to `pom.xml` (plugins section):
 <plugin>
   <groupId>org.owasp</groupId>
   <artifactId>dependency-check-maven</artifactId>
-  <version>13.0.0</version>
+  <version>13.1.0</version>
   <configuration>
     <failBuildOnCVSS>7</failBuildOnCVSS>
   </configuration>

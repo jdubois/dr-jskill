@@ -24,13 +24,13 @@ This guide covers creating front-end applications for Spring Boot using **Vue.js
 <!-- versions:start -->
 | Tool | Version |
 |------|---------|
-| Node.js | 24.22.2 |
-| npm | 11.21.1 |
-| Vue.js | 3.5.44 |
-| Vite | 8.3.5 |
+| Node.js | 24.24.0 |
+| npm | 11.21.3 |
+| Vue.js | 3.5.47 |
+| Vite | 8.4.1 |
 | Pinia | 4.1.0 |
-| Vue Router | 5.4.0 |
-| Vitest | 5.0.5 |
+| Vue Router | 5.6.1 |
+| Vitest | 5.1.2 |
 <!-- versions:end -->
 
 > Tip: `corepack enable` to use `pnpm`/`yarn` if preferred. Default instructions assume `npm`.
@@ -107,7 +107,7 @@ cd frontend
 npm install
 
 # Install Bootstrap and Bootstrap Icons
-npm install bootstrap@5.3.8 bootstrap-icons@1.13.2
+npm install bootstrap@5.3.9 bootstrap-icons@1.13.2
 ```
 
 > **Heads-up — create-vue's oxlint dual-linter breaks `npm install`.** Recent
@@ -261,8 +261,8 @@ Add to your `pom.xml`:
                         <goal>install-node-and-npm</goal>
                     </goals>
                     <configuration>
-                        <nodeVersion>v24.22.2</nodeVersion>
-                        <npmVersion>11.21.1</npmVersion>
+                        <nodeVersion>v24.24.0</nodeVersion>
+                        <npmVersion>11.21.3</npmVersion>
                     </configuration>
                 </execution>
                 

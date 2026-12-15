@@ -88,7 +88,7 @@ Integration tests verify the **whole stack**: REST → service → repository �
 ```
 Add an integration test TodoIntegrationIT that:
 
-- Uses Testcontainers with postgres:18-alpine via @ServiceConnection
+- Uses Testcontainers with postgres:19-alpine via @ServiceConnection
 - Creates a todo via POST, reads it back via GET, deletes it via DELETE
 - Asserts the todo is gone afterwards
 - Uses RestTestClient (Spring Framework 7) for HTTP-level assertions

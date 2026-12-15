@@ -749,7 +749,7 @@ Implement rate limiting for sensitive endpoints (login, registration):
 <dependency>
     <groupId>com.bucket4j</groupId>
     <artifactId>bucket4j_jdk17-core</artifactId>
-    <version>8.22.0</version>
+    <version>8.23.0</version>
 </dependency>
 ```
 

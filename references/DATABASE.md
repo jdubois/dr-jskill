@@ -17,7 +17,7 @@
 - **Engine:** PostgreSQL (preferred version: **18**; configure in `versions.json`).
 - **Schema management:** ✅ **Hibernate ddl-auto** — schema derived from `@Entity` classes. Do not offer Flyway or Liquibase.
 - **Driver:** `org.postgresql:postgresql` (bundled via start.spring.io dependency).
-- **Testcontainers:** Use `postgres:18-alpine` images.
+- **Testcontainers:** Use `postgres:19-alpine` images.
 
 ## Spring Boot Configuration
 
@@ -90,7 +90,7 @@ public class TestcontainersConfiguration {
   @Bean
   @ServiceConnection
   public PostgreSQLContainer postgresContainer() {
-    return new PostgreSQLContainer("postgres:18-alpine")
+    return new PostgreSQLContainer("postgres:19-alpine")
       .withReuse(true);
   }
 }
@@ -102,7 +102,7 @@ Use `@Import(TestcontainersConfiguration.class)` in integration tests. Keep the 
 ```yaml
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_DB: mydb
       POSTGRES_USER: user
