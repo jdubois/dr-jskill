@@ -26,11 +26,11 @@ or library releases.
 <!-- versions:start -->
 | Tool | Version |
 |------|---------|
-| Spring Boot | 4.1.2 |
+| Spring Boot | 4.2.0 |
 | Java (Temurin LTS) | 25 |
-| Maven (wrapper) | 3.10.0 |
-| Spring Framework (Boot-managed) | 7.0.10 |
-| Hibernate ORM (Boot-managed) | 7.4.13.Final |
+| Maven (wrapper) | 3.10.3 |
+| Spring Framework (Boot-managed) | 7.1.0 |
+| Hibernate ORM (Boot-managed) | 7.4.15.Final |
 | Testcontainers (Boot-managed) | 2.0.5 |
 <!-- versions:end -->
 
@@ -100,7 +100,7 @@ public class TestcontainersConfiguration {
     @Bean
     @ServiceConnection
     public PostgreSQLContainer<?> postgresContainer() {
-        return new PostgreSQLContainer<>("postgres:18-alpine");
+        return new PostgreSQLContainer<>("postgres:19-alpine");
     }
 }
 ```
@@ -141,7 +141,7 @@ import org.testcontainers.postgresql.PostgreSQLContainer;
 TC 2.x renamed `org.testcontainers:junit-jupiter` to
 `org.testcontainers:testcontainers-junit-jupiter`. Include it when using
 `@Testcontainers` / `@Container`; `@ServiceConnection` bean-based tests do not need
-those annotations. Spring Boot 4.1 manages JUnit Jupiter 6.
+those annotations. Spring Boot 4.2 manages JUnit Jupiter 6.
 
 ### 4. @WebMvcTest Moved to New Package
 

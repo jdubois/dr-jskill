@@ -39,7 +39,7 @@ Docker Compose files that wire them to PostgreSQL.
 3. A CRaC-enabled LTS JDK for the CRaC image (BellSoft Liberica **JDK 21** — CRaC is
    only published for LTS releases).
 4. Jakarta EE 11 / Servlet 6.1 baseline.
-5. PostgreSQL (`postgres:18-alpine`).
+5. PostgreSQL (`postgres:19-alpine`).
 
 **Techniques shared by these images:**
 
@@ -91,7 +91,7 @@ Create a `compose.yaml` file in your project root (or copy from `assets/compose.
 ```yaml
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_DB: mydb
       POSTGRES_USER: user
@@ -509,7 +509,7 @@ services:
   also runs unprivileged except for the CRIU capabilities it needs).
 - The distroless base has **no shell, package manager or curl**, which removes the bulk
   of OS-package CVEs and the usual "shell in the container" attack surface.
-- **Pin specific versions** in production (`postgres:18-alpine`, the digest of the
+- **Pin specific versions** in production (`postgres:19-alpine`, the digest of the
   distroless base) — avoid `latest`.
 - Scan images for vulnerabilities: `docker scout cves my-app`.
 
@@ -640,7 +640,7 @@ docker system prune -a                               # clean up unused images
 ## Deployment Checklist
 - [ ] Update database credentials (change from the default `user`/`password`).
 - [ ] Configure environment variables for production.
-- [ ] **Pin versions**: specific tags / digests (`postgres:18-alpine`, the distroless
+- [ ] **Pin versions**: specific tags / digests (`postgres:19-alpine`, the distroless
       base digest) — not `latest`.
 - [ ] **Java version**: Java 25 for the JVM/AOT/native images; **JDK 21** for CRaC.
 - [ ] **GraalVM version**: GraalVM 25+ for native images.

@@ -34,28 +34,28 @@ function getVersionValue(key, defaultValue = '') {
 
 export function getJavaVersion() { return getVersionValue('javaVersion', '25'); }
 export function getBootPreferredMajor() { return getVersionValue('springBootPreferredMajor', '4'); }
-export function getBootFallback() { return getVersionValue('springBootFallback', '4.1.2'); }
-export function getPostgresVersion() { return getVersionValue('postgresVersion', '18'); }
+export function getBootFallback() { return getVersionValue('springBootFallback', '4.2.0'); }
+export function getPostgresVersion() { return getVersionValue('postgresVersion', '19'); }
 export function getTemurinVersion() { return getVersionValue('temurinVersion', '25'); }
 export function getMavenMinVersion() { return getVersionValue('mavenMinVersion', '3.8.0'); }
-export function getMavenVersion() { return getVersionValue('mavenVersion', '3.10.0'); }
+export function getMavenVersion() { return getVersionValue('mavenVersion', '3.10.3'); }
 export function getMavenEnforcerPluginVersion() { return getVersionValue('mavenEnforcerPluginVersion', '3.7.0'); }
 export function getGraalvmVersion() { return getVersionValue('graalvmVersion', '25'); }
-export function getNodeVersion() { return getVersionValue('nodeVersion', '24.22.2'); }
-export function getNpmVersion() { return getVersionValue('npmVersion', '11.21.1'); }
-export function getViteVersion() { return getVersionValue('viteVersion', '8.3.5'); }
+export function getNodeVersion() { return getVersionValue('nodeVersion', '24.24.0'); }
+export function getNpmVersion() { return getVersionValue('npmVersion', '11.21.3'); }
+export function getViteVersion() { return getVersionValue('viteVersion', '8.4.1'); }
 export function getMavenFrontendPluginVersion() { return getVersionValue('mavenFrontendPluginVersion', '2.0.2'); }
-export function getVueVersion() { return getVersionValue('vueVersion', '3.5.44'); }
+export function getVueVersion() { return getVersionValue('vueVersion', '3.5.47'); }
 export function getPiniaVersion() { return getVersionValue('piniaVersion', '4.1.0'); }
-export function getVueRouterVersion() { return getVersionValue('vueRouterVersion', '5.4.0'); }
+export function getVueRouterVersion() { return getVersionValue('vueRouterVersion', '5.6.1'); }
 export function getReactVersion() { return getVersionValue('reactVersion', '19.3.1'); }
-export function getReactRouterVersion() { return getVersionValue('reactRouterVersion', '8.5.1'); }
-export function getAngularVersion() { return getVersionValue('angularVersion', '22.2.3'); }
-export function getBootstrapVersion() { return getVersionValue('bootstrapVersion', '5.3.8'); }
+export function getReactRouterVersion() { return getVersionValue('reactRouterVersion', '8.5.3'); }
+export function getAngularVersion() { return getVersionValue('angularVersion', '22.3.2'); }
+export function getBootstrapVersion() { return getVersionValue('bootstrapVersion', '5.3.9'); }
 export function getBootstrapIconsVersion() { return getVersionValue('bootstrapIconsVersion', '1.13.2'); }
 export function getTestcontainersVersion() { return getVersionValue('testcontainersVersion', '2.0.5'); }
-export function getSpringFrameworkVersion() { return getVersionValue('springFrameworkVersion', '7.0.10'); }
-export function getHibernateVersion() { return getVersionValue('hibernateVersion', '7.4.13.Final'); }
+export function getSpringFrameworkVersion() { return getVersionValue('springFrameworkVersion', '7.1.0'); }
+export function getHibernateVersion() { return getVersionValue('hibernateVersion', '7.4.15.Final'); }
 
 export function getVueFrontendVersions() {
   return {
@@ -65,13 +65,13 @@ export function getVueFrontendVersions() {
     bootstrap: getBootstrapVersion(),
     'bootstrap-icons': getBootstrapIconsVersion(),
     vite: getViteVersion(),
-    vitest: getVersionValue('vitestVersion', '5.0.5'),
-    '@vitejs/plugin-vue': getVersionValue('viteVuePluginVersion', '6.0.10'),
-    '@vue/test-utils': getVersionValue('vueTestUtilsVersion', '2.5.1'),
-    jsdom: getVersionValue('jsdomVersion', '30.1.3'),
-    eslint: getVersionValue('eslintVersion', '10.13.0'),
-    'eslint-plugin-vue': getVersionValue('eslintVuePluginVersion', '10.12.0'),
-    prettier: getVersionValue('prettierVersion', '3.9.10'),
+    vitest: getVersionValue('vitestVersion', '5.1.2'),
+    '@vitejs/plugin-vue': getVersionValue('viteVuePluginVersion', '6.1.1'),
+    '@vue/test-utils': getVersionValue('vueTestUtilsVersion', '2.6.0'),
+    jsdom: getVersionValue('jsdomVersion', '31.0.1'),
+    eslint: getVersionValue('eslintVersion', '10.16.0'),
+    'eslint-plugin-vue': getVersionValue('eslintVuePluginVersion', '10.13.0'),
+    prettier: getVersionValue('prettierVersion', '3.10.2'),
   };
 }
 

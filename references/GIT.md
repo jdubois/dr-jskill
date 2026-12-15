@@ -238,7 +238,7 @@ For the development database in `compose.yaml`, map the host port through `POSTG
 ```yaml
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_DB: mydb
       POSTGRES_USER: user
@@ -252,7 +252,7 @@ For a full-stack `docker-compose.yml`, use the host-specific ports and avoid fix
 ```yaml
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_DB: mydb
       POSTGRES_USER: user
@@ -289,7 +289,7 @@ For `.devcontainer/docker-compose.yml`, use the same PostgreSQL host-port mappin
 ```yaml
 services:
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     ports:
       - "${POSTGRES_PORT:-5432}:5432"
 ```

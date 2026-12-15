@@ -19,14 +19,14 @@ Node 24 and npm 11; newer release lines are not required for this workshop.
 | Tool | Version |
 |------|---------|
 | Java (Temurin LTS) | 25 |
-| Spring Boot | 4.1.2 |
-| Maven (wrapper) | 3.10.0 |
-| Node.js | 24.22.2 |
-| npm | 11.21.1 |
-| PostgreSQL | 18 |
-| Vue.js | 3.5.44 |
-| Vite | 8.3.5 |
-| Vitest | 5.0.5 |
+| Spring Boot | 4.2.0 |
+| Maven (wrapper) | 3.10.3 |
+| Node.js | 24.24.0 |
+| npm | 11.21.3 |
+| PostgreSQL | 19 |
+| Vue.js | 3.5.47 |
+| Vite | 8.4.1 |
+| Vitest | 5.1.2 |
 <!-- versions:end -->
 
 ### 1.1 Node.js 24 and npm 11

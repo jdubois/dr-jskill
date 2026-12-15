@@ -24,10 +24,10 @@ This guide covers creating front-end applications for Spring Boot using plain Ja
 <!-- versions:start -->
 | Tool | Version |
 |------|---------|
-| Node.js | 24.22.2 |
-| npm | 11.21.1 |
-| Vite | 8.3.5 |
-| Bootstrap | 5.3.8 |
+| Node.js | 24.24.0 |
+| npm | 11.21.3 |
+| Vite | 8.4.1 |
+| Bootstrap | 5.3.9 |
 <!-- versions:end -->
 
 > Default instructions assume `npm`; `corepack enable` for pnpm/yarn. No OpenAPI client generation provided.
@@ -174,8 +174,8 @@ Add to your `pom.xml`:
                         <goal>install-node-and-npm</goal>
                     </goals>
                     <configuration>
-                        <nodeVersion>v24.22.2</nodeVersion>
-                        <npmVersion>11.21.1</npmVersion>
+                        <nodeVersion>v24.24.0</nodeVersion>
+                        <npmVersion>11.21.3</npmVersion>
                     </configuration>
                 </execution>
                 
@@ -252,10 +252,10 @@ Edit `frontend/package.json`:
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "8.3.5"
+    "vite": "8.4.1"
   },
   "dependencies": {
-    "bootstrap": "5.3.8",
+    "bootstrap": "5.3.9",
     "bootstrap-icons": "1.13.2"
   }
 }

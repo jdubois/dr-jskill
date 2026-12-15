@@ -7,7 +7,7 @@
 |------|---------|
 | GraalVM | 25 |
 | Java (Temurin) | 25 |
-| PostgreSQL | 18 |
+| PostgreSQL | 19 |
 <!-- versions:end -->
 
 Run `node scripts/sync-versions-in-docs.mjs` at the repo root to keep this
@@ -236,7 +236,7 @@ services:
         condition: service_healthy
 
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_DB: mydb
       POSTGRES_USER: user
@@ -448,7 +448,7 @@ with a trace pointing at `com.zaxxer.hikari.HikariConfig.<clinit>`.
 
 **Root cause.** The GraalVM reachability-metadata repository bundled with
 `native-maven-plugin` has no config for the newer library versions Spring
-Boot 4.1 ships (HikariCP 7.x, Logback 1.5.x, Jackson 3.1.x) and
+Boot 4.2 ships (HikariCP 7.x, Logback 1.5.x, Jackson 3.1.x) and
 silently falls back to stale configs for HikariCP 6.0.0 / logback 1.5.7.
 Those stale configs force `HikariConfig` to be initialized at build time,
 which calls `LoggerFactory.getLogger(...)` and pulls SLF4J's internal
