@@ -1,18 +1,14 @@
 # The BootUI family
 
-Dr JSkill is one of three tools that share a common philosophy — Spring Boot done the way
-[Julien Dubois](https://www.julien-dubois.com) builds applications — and a shared **circle of color**
-design language. Each tool owns a color, and together they cover the full lifecycle of a Spring Boot app:
+Dr JSkill and BootUI reflect how [Julien Dubois](https://www.julien-dubois.com) builds Spring Boot applications.
+Dr JSkill generates the project, and BootUI lets you inspect it while it runs.
 
 | Tool | Color | What it does |
 | ---- | ----- | ------------ |
 | **Dr JSkill** | 🟤 Terracotta | An Agent Skill that **generates** Spring Boot applications from a prompt. |
 | **[BootUI](https://www.julien-dubois.com/boot-ui/)** | 🟢 Green | A starter that adds a local-only, in-app **developer console** to a running app. |
-| **[Coffilot](https://www.julien-dubois.com/coffilot/)** | 🔵 Blue | A Copilot side-panel that **builds, runs, tests, and debugs** the app. |
 
 ## How they work together
-
-The three tools chain together from an empty folder to a running, observable application:
 
 1. **Generate with Dr JSkill.** Ask GitHub Copilot CLI (or Claude Code) to create an application. Dr JSkill
    teaches the agent how to scaffold a Spring Boot 4 + Java 25 project with PostgreSQL, a REST API, your chosen
@@ -23,18 +19,11 @@ The three tools chain together from an empty folder to a running, observable app
    configuration, data sources, diagnostics, and advisor scans — all served from the app itself, loopback-only
    by default.
 
-3. **Drive everything with Coffilot.** Use **[Coffilot](https://www.julien-dubois.com/coffilot/)** to build,
-   run, package, test, and debug the application directly from the GitHub Copilot side panel, watching live JVM
-   metrics and pushing fixes straight back to the agent.
-
 ## The circle of color
 
-Each project owns a color in a shared gradient — **terracotta** for Dr JSkill, **green** for BootUI, and **blue** for
-Coffilot. Dr JSkill's own theme runs from terracotta (its primary brand color) into BootUI green (its accent), a small
-nod to the way the tools hand off to one another.
+Dr JSkill's theme pairs its **terracotta** primary color with **BootUI green** as an accent.
 
 ## Links
 
 - **Dr JSkill** — this site · [GitHub](https://github.com/jdubois/dr-jskill)
 - **BootUI** — <https://www.julien-dubois.com/boot-ui/>
-- **Coffilot** — <https://www.julien-dubois.com/coffilot/>

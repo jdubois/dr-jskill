@@ -51,13 +51,9 @@ Ask the agent for an app and it produces a project that includes:
 
 Versions for every tool and library are centralised in `versions.json`, so the whole generated stack stays consistent and current.
 
-## Works with BootUI and Coffilot
+## Works with BootUI
 
-Dr JSkill is part of a family of tools that share a **circle of color** design — terracotta for Dr JSkill, green for BootUI,
-and blue for Coffilot — and that fit together end to end:
+Dr JSkill generates your Spring Boot application. Add the **[BootUI](https://www.julien-dubois.com/boot-ui/)**
+starter to inspect health, metrics, and configuration in a local-only developer console inside the running app.
 
-1. **Dr JSkill** (terracotta) generates a Spring Boot application the way Julien Dubois builds them.
-2. Add the **[BootUI](https://www.julien-dubois.com/boot-ui/)** (green) starter for a local-only, in-app developer console.
-3. Drive build, run, test, and debug from the Copilot side panel with **[Coffilot](https://www.julien-dubois.com/coffilot/)** (blue).
-
-See [The BootUI family](WORKS-WITH.md) for how the three work together.
+See [how Dr JSkill and BootUI work together](WORKS-WITH.md).
